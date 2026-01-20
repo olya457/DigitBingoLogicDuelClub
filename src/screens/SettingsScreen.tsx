@@ -59,7 +59,7 @@ export default function SettingsScreen({ navigation }: Props) {
   const shareApp = async () => {
     try {
       await Share.share({
-        message: 'Try Digit Bingo Logic Duel Club — a quick logical challenge!',
+        message: 'Try BingoLogic DuelClub — a quick logical challenge!',
       });
     } catch {}
   };
